@@ -1,0 +1,15 @@
+{
+  "id": "2594a6fd4d",
+  "mensaje": "Segundo commit: archivo1 modificado y archivo3 agregado",
+  "fecha": "2025-11-23 12:54:20",
+  "archivos": [
+    {
+      "nombre_original": "archivo2.txt",
+      "nombre_objeto": "archivo2_2594a6fd4d.txt"
+    },
+    {
+      "nombre_original": "archivo.txt",
+      "nombre_objeto": "archivo_2594a6fd4d.txt"
+    }
+  ]
+}

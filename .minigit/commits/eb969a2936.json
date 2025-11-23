@@ -1,0 +1,11 @@
+{
+  "id": "eb969a2936",
+  "mensaje": "Mi primer commit",
+  "fecha": "2025-11-23 12:50:40",
+  "archivos": [
+    {
+      "nombre_original": "archivo.txt",
+      "nombre_objeto": "archivo_eb969a2936.txt"
+    }
+  ]
+}
